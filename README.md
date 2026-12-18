@@ -1,5 +1,11 @@
 # Koiwake — Stack or split your bids for lanterns • 48 cards • 6 rivals • 3 modes • 12 puzzles
 
+![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/TanZhiYu98/best-card-game-20261218-0000/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/TanZhiYu98/best-card-game-20261218-0000/reward.svg)
+
+Entry for [Make the best card game](https://make.fun/bounty/best-card-game-20261218-0000) on make.fun.
+
 ![License](https://img.shields.io/github/license/TanZhiYu98/best-card-game-20261218-0000)
 ![Last commit](https://img.shields.io/github/last-commit/TanZhiYu98/best-card-game-20261218-0000)
 ![Repo size](https://img.shields.io/github/repo-size/TanZhiYu98/best-card-game-20261218-0000)
